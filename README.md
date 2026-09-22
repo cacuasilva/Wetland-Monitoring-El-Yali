@@ -67,6 +67,12 @@ Los valores obtenidos corresponden a sectores analíticos y no constituyen super
 
 Las siguientes láminas integran la lectura espacial de las composiciones Sentinel-2 y de los indicadores de agua abierta. Se presentan como apoyo a la interpretación temporal y a la priorización de preguntas de seguimiento; no corresponden a delimitaciones oficiales ni a una evaluación de terreno.
 
+### Contexto y unidades analíticas
+
+![Ubicación de las unidades analíticas del caso de estudio](data/results/cartografia/mapa_01_contexto_unidades_analiticas.png)
+
+Albufera, Laguna Colejuda y Laguna Matanza son las tres unidades analíticas empleadas en el caso de estudio. Sus polígonos transparentes delimitan sectores de trabajo para comparar indicadores; no reemplazan la cartografía oficial de la reserva ni una delimitación de humedal.
+
 ### Frecuencia estimada de agua abierta, 2019–2025
 
 ![Frecuencia estimada de agua abierta en la Reserva Nacional El Yali](data/results/cartografia/mapa_02_frecuencia_agua_abierta.png)
@@ -75,9 +81,13 @@ Las siguientes láminas integran la lectura espacial de las composiciones Sentin
 
 ![Comparación estacional de composiciones Sentinel-2 y agua abierta estimada](data/results/cartografia/mapa_03_comparacion_estacional.png)
 
+La diferencia entre invierno y verano es esperable en un sistema mediterráneo. El aporte de esta comparación es observar si la magnitud y la ubicación de la variación estacional se repiten entre años y unidades, o si aparece una desviación que justifique revisar el sector. El RGB corresponde a la imagen base; la máscara celeste semitransparente representa agua abierta estimada mediante MNDWI mayor que 0.
+
 ### Cambio estimado de agua abierta entre inviernos
 
 ![Cambio estimado de agua abierta entre los inviernos de 2020 y 2024](data/results/cartografia/mapa_04_cambio_invernal_2020_2024.png)
+
+Azul indica una ganancia estimada de agua abierta en 2024 respecto de 2020; rojo, una pérdida estimada; y gris, detección de agua abierta en ambos inviernos. Estas categorías no asignan por sí mismas una condición favorable o desfavorable al humedal. Sirven para ubicar sectores donde conviene contrastar conectividad, bordes, vegetación emergente y antecedentes hidrológicos o territoriales antes de interpretar causas o definir medidas.
 
 ### Extensión máxima estimada de agua abierta, 2019–2025
 
@@ -89,7 +99,7 @@ Las siguientes láminas integran la lectura espacial de las composiciones Sentin
 - [Informe técnico de monitoreo y planificación (PDF)](documents/Informe_Tecnico_Monitoreo_y_Planificacion_El_Yali.pdf): integración de resultados, cartografía, indicadores de seguimiento, incertidumbre y propuesta de manejo adaptativo.
 - [Resultados generales](data/results/): tablas y figuras del análisis temporal agregado.
 - [Resultados por sector](data/results/sector_analysis/): indicadores desagregados, sensibilidad MNDWI y relaciones exploratorias con precipitación.
-- [Cartografía](data/results/cartografia/): láminas de frecuencia, comparación estacional, cambio y extensión máxima estimada de agua abierta.
+- [Cartografía](data/results/cartografia/): láminas de contexto, frecuencia, comparación estacional, cambio y extensión máxima estimada de agua abierta.
 
 ## Alcance
 
